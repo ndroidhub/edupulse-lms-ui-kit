@@ -11,27 +11,19 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Splash Brand Intro</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Onboarding • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Splash Brand Intro</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Onboarding • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="358" height="230" rx="28" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+        <rect x="155" y="138" width="80" height="80" rx="24" fill="#0F172A"/>
+        <text x="195" y="188" text-anchor="middle" font-family="Inter" font-size="34" font-weight="800" fill="#4ADE80">⚡</text>
+        <text x="195" y="256" text-anchor="middle" font-family="Inter" font-size="20" font-weight="800" fill="#14532D">Splash Brand Intro</text>
+        <text x="195" y="282" text-anchor="middle" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">WINTER COHORT 2026 • PST/EST</text>
+        <rect x="24" y="360" width="106" height="34" rx="17" fill="#0F172A"/>
+        <text x="77" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Front-End</text>
+        <rect x="142" y="360" width="114" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="199" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">Product Design</text>
+        <rect x="268" y="360" width="106" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="321" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">AI Eng</text>
+        <rect x="16" y="420" width="358" height="54" rx="27" fill="#0F172A"/>
+        <text x="195" y="452" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#FFFFFF">Continue to Cohort Hub →</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -43,27 +35,19 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Onboarding Cohort Learning</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Onboarding • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Onboarding Cohort Learning</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Onboarding • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="358" height="230" rx="28" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+        <rect x="155" y="138" width="80" height="80" rx="24" fill="#0F172A"/>
+        <text x="195" y="188" text-anchor="middle" font-family="Inter" font-size="34" font-weight="800" fill="#4ADE80">⚡</text>
+        <text x="195" y="256" text-anchor="middle" font-family="Inter" font-size="20" font-weight="800" fill="#14532D">Onboarding Cohort Learning</text>
+        <text x="195" y="282" text-anchor="middle" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">WINTER COHORT 2026 • PST/EST</text>
+        <rect x="24" y="360" width="106" height="34" rx="17" fill="#0F172A"/>
+        <text x="77" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Front-End</text>
+        <rect x="142" y="360" width="114" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="199" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">Product Design</text>
+        <rect x="268" y="360" width="106" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="321" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">AI Eng</text>
+        <rect x="16" y="420" width="358" height="54" rx="27" fill="#0F172A"/>
+        <text x="195" y="452" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#FFFFFF">Continue to Cohort Hub →</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -75,27 +59,19 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Login Student Account</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Auth • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Login Student Account</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Auth • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="358" height="230" rx="28" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+        <rect x="155" y="138" width="80" height="80" rx="24" fill="#0F172A"/>
+        <text x="195" y="188" text-anchor="middle" font-family="Inter" font-size="34" font-weight="800" fill="#4ADE80">⚡</text>
+        <text x="195" y="256" text-anchor="middle" font-family="Inter" font-size="20" font-weight="800" fill="#14532D">Login Student Account</text>
+        <text x="195" y="282" text-anchor="middle" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">WINTER COHORT 2026 • PST/EST</text>
+        <rect x="24" y="360" width="106" height="34" rx="17" fill="#0F172A"/>
+        <text x="77" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Front-End</text>
+        <rect x="142" y="360" width="114" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="199" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">Product Design</text>
+        <rect x="268" y="360" width="106" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="321" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">AI Eng</text>
+        <rect x="16" y="420" width="358" height="54" rx="27" fill="#0F172A"/>
+        <text x="195" y="452" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#FFFFFF">Continue to Cohort Hub →</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -107,27 +83,19 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Skill Goal Wizard</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Onboarding • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Skill Goal Wizard</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Onboarding • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="358" height="230" rx="28" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+        <rect x="155" y="138" width="80" height="80" rx="24" fill="#0F172A"/>
+        <text x="195" y="188" text-anchor="middle" font-family="Inter" font-size="34" font-weight="800" fill="#4ADE80">⚡</text>
+        <text x="195" y="256" text-anchor="middle" font-family="Inter" font-size="20" font-weight="800" fill="#14532D">Skill Goal Wizard</text>
+        <text x="195" y="282" text-anchor="middle" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">WINTER COHORT 2026 • PST/EST</text>
+        <rect x="24" y="360" width="106" height="34" rx="17" fill="#0F172A"/>
+        <text x="77" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Front-End</text>
+        <rect x="142" y="360" width="114" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="199" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">Product Design</text>
+        <rect x="268" y="360" width="106" height="34" rx="17" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="321" y="381" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0F172A">AI Eng</text>
+        <rect x="16" y="420" width="358" height="54" rx="27" fill="#0F172A"/>
+        <text x="195" y="452" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#FFFFFF">Continue to Cohort Hub →</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -287,7 +255,7 @@
   
         <rect x="16" y="108" width="358" height="210" rx="24" fill="#0F172A"/>
         <rect x="32" y="124" width="70" height="24" rx="12" fill="#EF4444"/>
-        <text x="67" y="140" text-anchor="middle" font-family="Inter" font-size="11" font-weight="800" fill="#FFFFFF">LIVE</text>
+        <text x="67" y="140" text-anchor="middle" font-family="Inter" font-size="11" font-weight="800" fill="#FFFFFF">LIVE • 184</text>
         <circle cx="195" cy="206" r="28" fill="#4ADE80"/>
         <polygon points="188,195 210,206 188,217" fill="#0F172A"/>
         <text x="32" y="294" font-family="Inter" font-size="13" font-weight="700" fill="#FFFFFF">Sarah Jenkins • 1080p60 Studio A</text>
@@ -310,7 +278,7 @@
   
         <rect x="16" y="108" width="358" height="210" rx="24" fill="#0F172A"/>
         <rect x="32" y="124" width="70" height="24" rx="12" fill="#EF4444"/>
-        <text x="67" y="140" text-anchor="middle" font-family="Inter" font-size="11" font-weight="800" fill="#FFFFFF">LIVE</text>
+        <text x="67" y="140" text-anchor="middle" font-family="Inter" font-size="11" font-weight="800" fill="#FFFFFF">LIVE • 184</text>
         <circle cx="195" cy="206" r="28" fill="#4ADE80"/>
         <polygon points="188,195 210,206 188,217" fill="#0F172A"/>
         <text x="32" y="294" font-family="Inter" font-size="13" font-weight="700" fill="#FFFFFF">Sarah Jenkins • 1080p60 Studio A</text>
@@ -333,7 +301,7 @@
   
         <rect x="16" y="108" width="358" height="210" rx="24" fill="#0F172A"/>
         <rect x="32" y="124" width="70" height="24" rx="12" fill="#EF4444"/>
-        <text x="67" y="140" text-anchor="middle" font-family="Inter" font-size="11" font-weight="800" fill="#FFFFFF">LIVE</text>
+        <text x="67" y="140" text-anchor="middle" font-family="Inter" font-size="11" font-weight="800" fill="#FFFFFF">LIVE • 184</text>
         <circle cx="195" cy="206" r="28" fill="#4ADE80"/>
         <polygon points="188,195 210,206 188,217" fill="#0F172A"/>
         <text x="32" y="294" font-family="Inter" font-size="13" font-weight="700" fill="#FFFFFF">Sarah Jenkins • 1080p60 Studio A</text>
@@ -386,27 +354,17 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Course Detail Syllabus</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Courses • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Course Detail Syllabus</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Courses • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="276" height="68" rx="18" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="32" y="138" font-family="Inter" font-size="12" font-weight="700" fill="#0F172A">Sarah Jenkins • Staff Mentor</text>
+        <text x="32" y="158" font-family="Inter" font-size="11" fill="#475569">Reviewed PR #42 — clean ThemeExtension!</text>
+        <rect x="98" y="192" width="276" height="68" rx="18" fill="#D8F8B8"/>
+        <text x="114" y="222" font-family="Inter" font-size="12" font-weight="700" fill="#14532D">Alex Morgan (You)</text>
+        <text x="114" y="242" font-family="Inter" font-size="11" fill="#14532D">Thanks! Ready for the 4:00 PM PST sync.</text>
+        <rect x="16" y="276" width="358" height="120" rx="20" fill="#DCEEFF" stroke="#E5E7EB"/>
+        <text x="34" y="312" font-family="Inter" font-size="13" font-weight="700" fill="#1E3A8A">PulseAI v2 Context Citation</text>
+        <text x="34" y="338" font-family="Inter" font-size="11" fill="#0F172A">Module 4 • 14:20 — ValueKey Route Isolation</text>
+        <rect x="16" y="698" width="358" height="52" rx="26" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="36" y="729" font-family="Inter" font-size="12" fill="#475569">Ask mentor or PulseAI v2...</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -418,18 +376,17 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Video Lesson Player</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Courses • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="210" rx="24" fill="#0F172A"/>
-        <rect x="32" y="124" width="70" height="24" rx="12" fill="#EF4444"/>
-        <text x="67" y="140" text-anchor="middle" font-family="Inter" font-size="11" font-weight="800" fill="#FFFFFF">LIVE</text>
-        <circle cx="195" cy="206" r="28" fill="#4ADE80"/>
-        <polygon points="188,195 210,206 188,217" fill="#0F172A"/>
-        <text x="32" y="294" font-family="Inter" font-size="13" font-weight="700" fill="#FFFFFF">Sarah Jenkins • 1080p60 Studio A</text>
-        <rect x="16" y="334" width="358" height="110" rx="22" fill="#F9E2F4" stroke="#E5E7EB"/>
-        <text x="34" y="370" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Live Poll: ThemeExtension (68%)</text>
-        <rect x="34" y="392" width="240" height="12" rx="6" fill="#EC4899"/>
-        <rect x="16" y="460" width="358" height="110" rx="22" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="34" y="496" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Q&amp;A Thread • 14 Upvotes</text>
-        <text x="34" y="522" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Alex Morgan • San Francisco (PST)</text>
+        <rect x="16" y="108" width="358" height="206" rx="22" fill="#0F172A"/>
+        <circle cx="195" cy="204" r="30" fill="#4ADE80"/>
+        <polygon points="187,192 211,204 187,216" fill="#0F172A"/>
+        <rect x="32" y="286" width="326" height="6" rx="3" fill="#334155"/>
+        <rect x="32" y="286" width="210" height="6" rx="3" fill="#4ADE80"/>
+        <rect x="16" y="332" width="358" height="106" rx="20" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="34" y="366" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">04 • Async State &amp; ThemeExtension</text>
+        <text x="34" y="390" font-family="Inter" font-size="12" font-weight="500" fill="#475569">18:42 / 28:10 • 1.25x Speed • HD Captions</text>
+        <rect x="16" y="454" width="358" height="140" rx="20" fill="#DCEEFF" stroke="#E5E7EB"/>
+        <text x="34" y="488" font-family="Inter" font-size="13" font-weight="700" fill="#1E3A8A">Synced Lecture Chapters</text>
+        <text x="34" y="516" font-family="Inter" font-size="12" font-weight="600" fill="#0F172A">00:00 Token Setup • 06:40 CustomPainter • 14:20 Tests</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -473,27 +430,15 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Cohort Enrollment Checkout</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Checkout • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Cohort Enrollment Checkout</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Checkout • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="358" height="148" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+        <text x="36" y="144" font-family="Inter" font-size="12" font-weight="800" fill="#14532D">USD TUITION SUMMARY</text>
+        <text x="36" y="186" font-family="Inter" font-size="32" font-weight="800" fill="#14532D">$1,450.00</text>
+        <text x="36" y="218" font-family="Inter" font-size="12" font-weight="600" fill="#14532D">Winter Cohort 2026 • 0% APR Split Available</text>
+        <rect x="16" y="274" width="358" height="120" rx="20" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="36" y="312" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Visa •••• 4242 (San Francisco, CA)</text>
+        <text x="36" y="338" font-family="Inter" font-size="12" fill="#475569">Instant receipt &amp; cohort seat reservation</text>
+        <rect x="16" y="420" width="358" height="54" rx="27" fill="#0F172A"/>
+        <text x="195" y="452" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#FFFFFF">Confirm &amp; Pay $1,450 →</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -505,27 +450,15 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Enrollment Confirmed Pass</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Checkout • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Enrollment Confirmed Pass</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Checkout • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="358" height="148" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+        <text x="36" y="144" font-family="Inter" font-size="12" font-weight="800" fill="#14532D">USD TUITION SUMMARY</text>
+        <text x="36" y="186" font-family="Inter" font-size="32" font-weight="800" fill="#14532D">$1,450.00</text>
+        <text x="36" y="218" font-family="Inter" font-size="12" font-weight="600" fill="#14532D">Winter Cohort 2026 • 0% APR Split Available</text>
+        <rect x="16" y="274" width="358" height="120" rx="20" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="36" y="312" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Visa •••• 4242 (San Francisco, CA)</text>
+        <text x="36" y="338" font-family="Inter" font-size="12" fill="#475569">Instant receipt &amp; cohort seat reservation</text>
+        <rect x="16" y="420" width="358" height="54" rx="27" fill="#0F172A"/>
+        <text x="195" y="452" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#FFFFFF">Confirm &amp; Pay $1,450 →</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -537,27 +470,17 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Mentor Directory List</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Mentors • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Mentor Directory List</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Mentors • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="276" height="68" rx="18" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="32" y="138" font-family="Inter" font-size="12" font-weight="700" fill="#0F172A">Sarah Jenkins • Staff Mentor</text>
+        <text x="32" y="158" font-family="Inter" font-size="11" fill="#475569">Reviewed PR #42 — clean ThemeExtension!</text>
+        <rect x="98" y="192" width="276" height="68" rx="18" fill="#D8F8B8"/>
+        <text x="114" y="222" font-family="Inter" font-size="12" font-weight="700" fill="#14532D">Alex Morgan (You)</text>
+        <text x="114" y="242" font-family="Inter" font-size="11" fill="#14532D">Thanks! Ready for the 4:00 PM PST sync.</text>
+        <rect x="16" y="276" width="358" height="120" rx="20" fill="#DCEEFF" stroke="#E5E7EB"/>
+        <text x="34" y="312" font-family="Inter" font-size="13" font-weight="700" fill="#1E3A8A">PulseAI v2 Context Citation</text>
+        <text x="34" y="338" font-family="Inter" font-size="11" fill="#0F172A">Module 4 • 14:20 — ValueKey Route Isolation</text>
+        <rect x="16" y="698" width="358" height="52" rx="26" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="36" y="729" font-family="Inter" font-size="12" fill="#475569">Ask mentor or PulseAI v2...</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -569,27 +492,17 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Book Mentorship Slot</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Mentors • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Book Mentorship Slot</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Mentors • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="276" height="68" rx="18" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="32" y="138" font-family="Inter" font-size="12" font-weight="700" fill="#0F172A">Sarah Jenkins • Staff Mentor</text>
+        <text x="32" y="158" font-family="Inter" font-size="11" fill="#475569">Reviewed PR #42 — clean ThemeExtension!</text>
+        <rect x="98" y="192" width="276" height="68" rx="18" fill="#D8F8B8"/>
+        <text x="114" y="222" font-family="Inter" font-size="12" font-weight="700" fill="#14532D">Alex Morgan (You)</text>
+        <text x="114" y="242" font-family="Inter" font-size="11" fill="#14532D">Thanks! Ready for the 4:00 PM PST sync.</text>
+        <rect x="16" y="276" width="358" height="120" rx="20" fill="#DCEEFF" stroke="#E5E7EB"/>
+        <text x="34" y="312" font-family="Inter" font-size="13" font-weight="700" fill="#1E3A8A">PulseAI v2 Context Citation</text>
+        <text x="34" y="338" font-family="Inter" font-size="11" fill="#0F172A">Module 4 • 14:20 — ValueKey Route Isolation</text>
+        <rect x="16" y="698" width="358" height="52" rx="26" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="36" y="729" font-family="Inter" font-size="12" fill="#475569">Ask mentor or PulseAI v2...</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -601,27 +514,17 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Mentor Direct Chat</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Mentors • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Mentor Direct Chat</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Mentors • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="276" height="68" rx="18" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="32" y="138" font-family="Inter" font-size="12" font-weight="700" fill="#0F172A">Sarah Jenkins • Staff Mentor</text>
+        <text x="32" y="158" font-family="Inter" font-size="11" fill="#475569">Reviewed PR #42 — clean ThemeExtension!</text>
+        <rect x="98" y="192" width="276" height="68" rx="18" fill="#D8F8B8"/>
+        <text x="114" y="222" font-family="Inter" font-size="12" font-weight="700" fill="#14532D">Alex Morgan (You)</text>
+        <text x="114" y="242" font-family="Inter" font-size="11" fill="#14532D">Thanks! Ready for the 4:00 PM PST sync.</text>
+        <rect x="16" y="276" width="358" height="120" rx="20" fill="#DCEEFF" stroke="#E5E7EB"/>
+        <text x="34" y="312" font-family="Inter" font-size="13" font-weight="700" fill="#1E3A8A">PulseAI v2 Context Citation</text>
+        <text x="34" y="338" font-family="Inter" font-size="11" fill="#0F172A">Module 4 • 14:20 — ValueKey Route Isolation</text>
+        <rect x="16" y="698" width="358" height="52" rx="26" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="36" y="729" font-family="Inter" font-size="12" fill="#475569">Ask mentor or PulseAI v2...</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -662,7 +565,7 @@
         <circle cx="76" cy="173" r="36" stroke="#4ADE80" stroke-width="8"/>
         <text x="76" y="179" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#14532D">92%</text>
         <text x="132" y="166" font-family="Inter" font-size="17" font-weight="700" fill="#14532D">Study Hours Analytics</text>
-        <text x="132" y="190" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">Analytics • NdroidHub Studio</text>
+        <text x="132" y="190" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">21.5 hrs this week • +14%</text>
         <rect x="16" y="254" width="358" height="160" rx="24" fill="#DCEEFF" stroke="#E5E7EB"/>
         <text x="36" y="284" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">7-Day Focus Telemetry</text>
         <rect x="40" y="328" width="22" height="52" rx="11" fill="#3B82F6"/><rect x="86" y="296" width="22" height="84" rx="11" fill="#3B82F6"/><rect x="132" y="312" width="22" height="68" rx="11" fill="#3B82F6"/><rect x="178" y="282" width="22" height="98" rx="11" fill="#0F172A"/><rect x="224" y="306" width="22" height="74" rx="11" fill="#3B82F6"/><rect x="270" y="334" width="22" height="46" rx="11" fill="#3B82F6"/><rect x="316" y="342" width="22" height="38" rx="11" fill="#3B82F6"/>
@@ -683,27 +586,15 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">Verified Certificate Preview</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">Community • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">Verified Certificate Preview</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">Community • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="358" height="290" rx="26" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <rect x="32" y="124" width="326" height="258" rx="20" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+        <text x="195" y="168" text-anchor="middle" font-family="Inter" font-size="12" font-weight="800" fill="#14532D">VERIFIED COHORT CREDENTIAL</text>
+        <text x="195" y="210" text-anchor="middle" font-family="Inter" font-size="22" font-weight="800" fill="#14532D">Alex Morgan</text>
+        <text x="195" y="240" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#14532D">AI Engineering &amp; Product Systems</text>
+        <rect x="155" y="272" width="80" height="80" rx="12" fill="#0F172A"/>
+        <text x="195" y="318" text-anchor="middle" font-family="monospace" font-size="11" fill="#4ADE80">QR PASS</text>
+        <rect x="16" y="420" width="358" height="54" rx="27" fill="#0F172A"/>
+        <text x="195" y="452" text-anchor="middle" font-family="Inter" font-size="14" font-weight="700" fill="#FFFFFF">Share to LinkedIn Profile</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -715,27 +606,17 @@
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#0F172A">AI Study Tutor Chat</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#475569">AI Tutor • NdroidHub Studio</text>
   
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#14532D">AI Study Tutor Chat</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#14532D">AI Tutor • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#0F172A">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#0F172A">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+        <rect x="16" y="108" width="276" height="68" rx="18" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="32" y="138" font-family="Inter" font-size="12" font-weight="700" fill="#0F172A">Sarah Jenkins • Staff Mentor</text>
+        <text x="32" y="158" font-family="Inter" font-size="11" fill="#475569">Reviewed PR #42 — clean ThemeExtension!</text>
+        <rect x="98" y="192" width="276" height="68" rx="18" fill="#D8F8B8"/>
+        <text x="114" y="222" font-family="Inter" font-size="12" font-weight="700" fill="#14532D">Alex Morgan (You)</text>
+        <text x="114" y="242" font-family="Inter" font-size="11" fill="#14532D">Thanks! Ready for the 4:00 PM PST sync.</text>
+        <rect x="16" y="276" width="358" height="120" rx="20" fill="#DCEEFF" stroke="#E5E7EB"/>
+        <text x="34" y="312" font-family="Inter" font-size="13" font-weight="700" fill="#1E3A8A">PulseAI v2 Context Citation</text>
+        <text x="34" y="338" font-family="Inter" font-size="11" fill="#0F172A">Module 4 • 14:20 — ValueKey Route Isolation</text>
+        <rect x="16" y="698" width="358" height="52" rx="26" fill="#FFFFFF" stroke="#E5E7EB"/>
+        <text x="36" y="729" font-family="Inter" font-size="12" fill="#475569">Ask mentor or PulseAI v2...</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#0F172A"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Home</text>
@@ -751,7 +632,7 @@
         <circle cx="76" cy="173" r="36" stroke="#4ADE80" stroke-width="8"/>
         <text x="76" y="179" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#14532D">92%</text>
         <text x="132" y="166" font-family="Inter" font-size="17" font-weight="700" fill="#14532D">Pomodoro Focus Timer</text>
-        <text x="132" y="190" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">Focus • NdroidHub Studio</text>
+        <text x="132" y="190" font-family="Inter" font-size="12" font-weight="500" fill="#14532D">21.5 hrs this week • +14%</text>
         <rect x="16" y="254" width="358" height="160" rx="24" fill="#DCEEFF" stroke="#E5E7EB"/>
         <text x="36" y="284" font-family="Inter" font-size="14" font-weight="700" fill="#0F172A">7-Day Focus Telemetry</text>
         <rect x="40" y="328" width="22" height="52" rx="11" fill="#3B82F6"/><rect x="86" y="296" width="22" height="84" rx="11" fill="#3B82F6"/><rect x="132" y="312" width="22" height="68" rx="11" fill="#3B82F6"/><rect x="178" y="282" width="22" height="98" rx="11" fill="#0F172A"/><rect x="224" y="306" width="22" height="74" rx="11" fill="#3B82F6"/><rect x="270" y="334" width="22" height="46" rx="11" fill="#3B82F6"/><rect x="316" y="342" width="22" height="38" rx="11" fill="#3B82F6"/>
@@ -803,28 +684,7 @@
   <circle cx="36" cy="68" r="18" fill="#131C31" stroke="#26334D"/>
   <text x="66" y="65" font-family="Inter" font-size="17" font-weight="700" fill="#F8FAFC">Dark Daily Schedule Timeline</text>
   <text x="66" y="83" font-family="Inter" font-size="12" font-weight="500" fill="#94A3B8">Dark Showcase • NdroidHub Studio</text>
-  
-        <rect x="16" y="108" width="358" height="132" rx="24" fill="#132F25" stroke="#4ADE80" stroke-opacity="0.35"/>
-        <text x="36" y="150" font-family="Inter" font-size="18" font-weight="700" fill="#D8F8B8">Dark Daily Schedule Timeline</text>
-        <text x="36" y="176" font-family="Inter" font-size="13" font-weight="500" fill="#D8F8B8">Dark Showcase • NdroidHub Studio</text>
-        <circle cx="48" cy="212" r="12" fill="#4ADE80" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="66" cy="212" r="12" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2"/>
-        <circle cx="84" cy="212" r="12" fill="#EC4899" stroke="#FFFFFF" stroke-width="2"/>
-        <rect x="16" y="254" width="173" height="148" rx="24" fill="#2E1630" stroke="#EC4899" stroke-opacity="0.3"/>
-        <text x="32" y="318" font-family="Inter" font-size="15" font-weight="700" fill="#F8FAFC">Let's talk!</text>
-        <rect x="32" y="348" width="110" height="32" rx="16" fill="#0F172A"/>
-        <text x="87" y="369" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#FFFFFF">Action →</text>
-        <rect x="201" y="254" width="173" height="148" rx="24" fill="#132542" stroke="#3B82F6" stroke-opacity="0.3"/>
-        <circle cx="287" cy="322" r="38" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="8"/>
-        <path d="M287 284 A38 38 0 1 1 250 334" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
-        <text x="287" y="328" text-anchor="middle" font-family="Inter" font-size="16" font-weight="800" fill="#F8FAFC">92%</text>
-        <rect x="16" y="418" width="358" height="120" rx="24" fill="#131C31" stroke="#26334D"/>
-        <text x="36" y="456" font-family="Inter" font-size="14" font-weight="700" fill="#F8FAFC">Intro to Front-End • 28 lessons</text>
-        <rect x="36" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="70" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="104" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="138" y="482" width="28" height="12" rx="6" fill="#4ADE80"/>
-        <rect x="172" y="482" width="28" height="12" rx="6" fill="#E5E7EB"/>
+  <rect x="16" y="108" width="358" height="54" rx="18" fill="#131C31" stroke="#26334D"/><text x="34" y="140" font-family="Inter" font-size="13" font-weight="700" fill="#F8FAFC">Mon 12   Tue 13   Wed 14   Thu 15   Fri 16</text><text x="18" y="212" font-family="Inter" font-size="11" font-weight="700" fill="#94A3B8">9 AM</text><rect x="70" y="180" width="304" height="82" rx="20" fill="#132F25" stroke="#26334D"/><text x="88" y="212" font-family="Inter" font-size="14" font-weight="700" fill="#F8FAFC">Intro to Front-End</text><text x="88" y="236" font-family="Inter" font-size="11" font-weight="500" fill="#94A3B8">Sarah Jenkins • 09:15–11:45</text><text x="18" y="310" font-family="Inter" font-size="11" font-weight="700" fill="#94A3B8">12 PM</text><rect x="70" y="278" width="304" height="82" rx="20" fill="#132542" stroke="#26334D"/><text x="88" y="310" font-family="Inter" font-size="14" font-weight="700" fill="#F8FAFC">Digital Product Creation</text><text x="88" y="334" font-family="Inter" font-size="11" font-weight="500" fill="#94A3B8">Marcus Vance • 12:45–15:00</text><text x="18" y="408" font-family="Inter" font-size="11" font-weight="700" fill="#94A3B8">4 PM</text><rect x="70" y="376" width="304" height="82" rx="20" fill="#2E1630" stroke="#26334D"/><text x="88" y="408" font-family="Inter" font-size="14" font-weight="700" fill="#F8FAFC">1:1 Portfolio Critique</text><text x="88" y="432" font-family="Inter" font-size="11" font-weight="500" fill="#94A3B8">David Miller • 16:00–17:15</text><text x="18" y="506" font-family="Inter" font-size="11" font-weight="700" fill="#94A3B8">6 PM</text><rect x="70" y="474" width="304" height="82" rx="20" fill="#2D2212" stroke="#26334D"/><text x="88" y="506" font-family="Inter" font-size="14" font-weight="700" fill="#F8FAFC">Peer Study Pod #4</text><text x="88" y="530" font-family="Inter" font-size="11" font-weight="500" fill="#94A3B8">Elena Rostova • 18:00–19:00</text>
   <rect x="16" y="784" width="358" height="48" rx="24" fill="#131C31" stroke="#26334D"/>
   <rect x="26" y="792" width="76" height="32" rx="16" fill="#F8FAFC"/>
   <text x="64" y="812" text-anchor="middle" font-family="Inter" font-size="11" font-weight="700" fill="#0B1120">Home</text>
