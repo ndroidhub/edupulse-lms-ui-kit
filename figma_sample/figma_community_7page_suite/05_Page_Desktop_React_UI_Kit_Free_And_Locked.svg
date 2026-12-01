@@ -1,0 +1,1450 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4640" height="8900" viewBox="0 0 4640 8900" fill="none">
+
+  <g id="Page / Desktop UI Kit">
+    <rect width="4640" height="8900" fill="#F5F6F8"/>
+    <text x="80" y="100" font-family="Inter" font-size="46" font-weight="800" fill="#0F172A">Desktop &amp; React Web Kit — 25 Free Widescreen Screens (1440×900)</text>
+    <g id="Screen / Desktop / D001"><rect x="80" y="180" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="180" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D001</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Student Bento Dashboard</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Winter Cohort &#x27;26 • San Francisco, CA (PST)</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D002"><rect x="1580" y="180" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="180" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D002</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Weekly Timetable Grid</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">January 2026 • PST &amp; EST Studios</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D004"><rect x="3080" y="180" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="180" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D004</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Live Classroom Stage</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Sarah Jenkins • 1080p60 HD Studio A</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D007"><rect x="80" y="1140" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="1140" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D007</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Course Syllabus Hub</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Intro to Front-End Development • 28 Lessons</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D008"><rect x="1580" y="1140" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="1140" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D008</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Theater Video Player</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Module 2.4 • Bento Layout Systems</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D009"><rect x="3080" y="1140" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="1140" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D009</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Split Code Sandbox</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">app_tokens.dart • Live Preview</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D011"><rect x="80" y="2100" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="2100" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D011</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Active Lessons Kanban</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Track Your Cohort Modules</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D012"><rect x="1580" y="2100" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="2100" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D012</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Cohort Catalog Explorer</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Spring &amp; Winter 2026 Enrollment</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D014"><rect x="3080" y="2100" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="2100" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D014</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Enrollment Checkout Split</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Stripe USD Billing • $699.00 USD</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D015"><rect x="80" y="3060" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="3060" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D015</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Mentor Directory Grid</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Stripe, Linear, Vercel &amp; Atlassian Leads</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D017"><rect x="1580" y="3060" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="3060" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D017</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Mentor Omnibox Chat</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Direct Threads with Sarah &amp; Marcus</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D019"><rect x="3080" y="3060" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="3060" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D019</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Capstone Projects Hub</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">3 Cohort Milestones • GitHub Integrated</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D022"><rect x="80" y="4020" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="4020" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D022</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Code Review Diff Viewer</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Reviewed by Sarah Jenkins • 96/100</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D025"><rect x="1580" y="4020" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="4020" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D025</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Study Hours Telemetry</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">21:30 hrs logged • Weekly Goal 24h</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D028"><rect x="3080" y="4020" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="4020" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D028</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Collaborative Whiteboard</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Marcus Vance + 4 Fellows Live</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D030"><rect x="80" y="4980" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="4980" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D030</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Certificate Studio</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Credential ID: EP-US-2026-042</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D031"><rect x="1580" y="4980" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="4980" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D031</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop AI Copilot Sidebar</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">PulseAI • Contextual Lesson Assistant</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D033"><rect x="3080" y="4980" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="4980" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D033</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop AI Mock Interview Suite</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Stripe SF Front-End Loop</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D037"><rect x="80" y="5940" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="5940" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D037</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Career Hiring Portal</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Stripe, Linear &amp; Vercel US Roles</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D043"><rect x="1580" y="5940" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="5940" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D043</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Billing &amp; Invoices Table</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">USD Tuition Receipts • $819.00 USD</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D046"><rect x="3080" y="5940" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="5940" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D046</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Bento Hub</text>
+    <text x="32" y="156" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Timetable</text>
+    <text x="32" y="196" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Live Studio</text>
+    <text x="32" y="236" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#475569">Courses &amp; Mentors</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Login Split Showcase</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Sign in to EduPulse Cohort Hub</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <!-- Wide Green Schedule Card -->
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.4"/>
+    <rect x="296" y="120" width="132" height="28" rx="14" fill="#0F172A"/>
+    <text x="362" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Jan 15 • Thursday</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#14532D">Intro to Front-End Development • 09:15–11:45 AM PST</text>
+    <text x="296" y="214" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#14532D">Digital Product Creation • 12:45–03:00 PM PST</text>
+
+    <!-- Pink Chat Card -->
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#831843">Let's talk right now!</text>
+    <rect x="876" y="220" width="220" height="40" rx="20" fill="#0F172A"/>
+    <text x="986" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Start chat →</text>
+
+    <!-- Sky Ring Gauge Card -->
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.2" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <text x="1274" y="192" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#0F172A">21:30</text>
+    <text x="1274" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569">Hours spent</text>
+
+    <!-- Bottom 3-Column Active Lessons / Cards -->
+    <rect x="272" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="296" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Intro to Front-End Development</text>
+    <text x="296" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">28 lessons • 17 hours • 5 lessons left</text>
+    <rect x="296" y="420" width="260" height="14" rx="7" fill="#4ADE80"/>
+
+    <rect x="658" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="682" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Digital Product Creation</text>
+    <text x="682" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">24 lessons • 14 hours • 7 lessons left</text>
+    <rect x="682" y="420" width="220" height="14" rx="7" fill="#3B82F6"/>
+
+    <rect x="1044" y="318" width="364" height="220" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="1068" y="362" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Applied AI Interface Systems</text>
+    <text x="1068" y="384" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">18 lessons • 11 hours • 9 lessons left</text>
+    <rect x="1068" y="420" width="180" height="14" rx="7" fill="#EC4899"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D051"><rect x="80" y="6900" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="6900" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D051</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Workspace</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Instructor Command Hub</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">Sarah Jenkins • 12 PRs • $4,820 USD</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
+    <text x="296" y="156" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#14532D">Desktop Instructor Command Hub</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#14532D">Sarah Jenkins • 12 PRs • $4,820 USD</text>
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="17" font-weight="700" fill="#831843">Live Action</text>
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <rect x="272" y="318" width="1136" height="260" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D063"><rect x="1580" y="6900" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="1580" y="6900" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#F5F6F8"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#0F172A"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0F172A">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#64748B">Desktop • D063</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#0F172A"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Workspace</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#D8F8B8"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#14532D">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#14532D">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Desktop Academy Admin Overview</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#64748B">NdroidHub Studio • $48,900 MRR</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#0F172A"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#D8F8B8" stroke="#4ADE80" stroke-opacity="0.35"/>
+    <text x="296" y="156" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#14532D">Desktop Academy Admin Overview</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#14532D">NdroidHub Studio • $48,900 MRR</text>
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#F9E2F4" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="17" font-weight="700" fill="#831843">Live Action</text>
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#DCEEFF" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <rect x="272" y="318" width="1136" height="260" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D071"><rect x="3080" y="6900" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="3080" y="6900" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#0B1120"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#131C31" stroke="#26334D"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#F8FAFC"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Desktop • D071</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#F8FAFC"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#0B1120">Workspace</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#132F25"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#D8F8B8">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#D8F8B8">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#131C31" stroke="#26334D"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Desktop Dark Student Bento Dashboard</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Dark Mode • Alex Morgan (PST)</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#F8FAFC"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0B1120">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#132F25" stroke="#4ADE80" stroke-opacity="0.35"/>
+    <text x="296" y="156" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#D8F8B8">Desktop Dark Student Bento Dashboard</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#D8F8B8">Dark Mode • Alex Morgan (PST)</text>
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#2E1630" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="17" font-weight="700" fill="#F9E2F4">Live Action</text>
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#132542" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <rect x="272" y="318" width="1136" height="260" rx="24" fill="#131C31" stroke="#26334D"/>
+  </g>
+</svg></g><g id="Screen / Desktop / D072"><rect x="80" y="7860" width="1440" height="900" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/><svg x="80" y="7860" width="1440" height="900" viewBox="0 0 1440 900">
+  <g id="background">
+    <rect width="1440" height="900" fill="#0B1120"/>
+  </g>
+  <g id="sidebar">
+    <rect width="240" height="900" fill="#131C31" stroke="#26334D"/>
+    <rect x="20" y="24" width="36" height="36" rx="11" fill="#F8FAFC"/>
+    <text x="68" y="40" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">EduPulse</text>
+    <text x="68" y="56" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">Desktop • D072</text>
+    <rect x="14" y="88" width="212" height="40" rx="14" fill="#F8FAFC"/>
+    <text x="32" y="113" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#0B1120">Workspace</text>
+    <rect x="16" y="814" width="208" height="64" rx="16" fill="#132F25"/>
+    <text x="32" y="844" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#D8F8B8">Alex Morgan</text>
+    <text x="32" y="862" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#D8F8B8">PST • 4,820 XP</text>
+  </g>
+  <g id="topbar">
+    <rect x="240" y="0" width="1200" height="68" fill="#131C31" stroke="#26334D"/>
+    <text x="272" y="32" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Desktop Dark Weekly Timetable</text>
+    <text x="272" y="50" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Dark Mode • Jan 15 Thursday PST</text>
+    <rect x="1250" y="18" width="156" height="32" rx="16" fill="#F8FAFC"/>
+    <text x="1328" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0B1120">⌘K Command</text>
+  </g>
+  <g id="bento-grid">
+    <rect x="272" y="96" width="560" height="190" rx="24" fill="#132F25" stroke="#4ADE80" stroke-opacity="0.35"/>
+    <text x="296" y="156" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#D8F8B8">Desktop Dark Weekly Timetable</text>
+    <text x="296" y="184" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#D8F8B8">Dark Mode • Jan 15 Thursday PST</text>
+    <rect x="852" y="96" width="268" height="190" rx="24" fill="#2E1630" stroke="#EC4899" stroke-opacity="0.35"/>
+    <text x="876" y="180" font-family="Inter, sans-serif" font-size="17" font-weight="700" fill="#F9E2F4">Live Action</text>
+    <rect x="1140" y="96" width="268" height="190" rx="24" fill="#132542" stroke="#3B82F6" stroke-opacity="0.35"/>
+    <circle cx="1274" cy="191" r="52" stroke="#3B82F6" stroke-opacity="0.25" stroke-width="10"/>
+    <path d="M1274 139 A52 52 0 1 1 1226 212" stroke="#3B82F6" stroke-width="10" stroke-linecap="round"/>
+    <rect x="272" y="318" width="1136" height="260" rx="24" fill="#131C31" stroke="#26334D"/>
+  </g>
+</svg></g>
+  <g id="Promo / Desktop / Locked">
+    <rect x="1580" y="7860" width="1440" height="900" rx="20" fill="#0F172A"/>
+    <text x="2300" y="8240" text-anchor="middle" font-family="Inter" font-size="44" font-weight="800" fill="#FFFFFF">+75 More Widescreen Desktop Screens</text>
+    <text x="2300" y="8300" text-anchor="middle" font-family="Inter" font-size="22" font-weight="500" fill="#94A3B8">Includes Flutter Desktop + Functional React 18 &amp; Tailwind CSS Web App</text>
+    <rect x="2080" y="8350" width="440" height="64" rx="32" fill="#4ADE80"/>
+    <text x="2300" y="8390" text-anchor="middle" font-family="Inter" font-size="20" font-weight="800" fill="#0F172A">Get Full Bundle ($49) ↗</text>
+    <text x="2300" y="8455" text-anchor="middle" font-family="Inter" font-size="14" font-weight="600" fill="#64748B">https://ndroidhub.gumroad.com/l/edupulse-lms-mobile-desktop-react-tailwind-ui-kit</text>
+  </g>
+  </g>
+</svg>
