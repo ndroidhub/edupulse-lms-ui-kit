@@ -141,7 +141,7 @@ export const DesktopShell: React.FC<DesktopShellProps> = ({
               to="/"
               className="px-3.5 py-2 rounded-full bg-[#0F172A] text-white dark:bg-[#F8FAFC] dark:text-[#0B1120] text-xs font-bold"
             >
-              All 50 Screens
+              200 Screens
             </Link>
           </div>
         </header>
@@ -159,7 +159,7 @@ export const DesktopShell: React.FC<DesktopShellProps> = ({
                 autoFocus
                 value={cmdQuery}
                 onChange={(e) => setCmdQuery(e.target.value)}
-                placeholder="Jump to D001..D050..."
+                placeholder="Jump to D001..D100..."
                 className="flex-1 bg-transparent outline-none text-sm"
               />
               <button onClick={() => setCmdOpen(false)}>

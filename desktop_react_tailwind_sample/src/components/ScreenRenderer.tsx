@@ -361,20 +361,86 @@ export const ScreenRenderer: React.FC<{ screen: DesktopScreenMeta }> = ({
     );
   }
 
-  // Code Sandbox, Diff Viewer, Certificate Studio & Split Workspace
+  // Code Sandbox, Diff Viewer & Split Workspace (Full-Height Rich IDE)
   if (['D009', 'D022', 'D035', 'D075', 'D081'].includes(screen.id)) {
+    const codeLines = [
+      { ln: 368, kind: 'ctx', text: 'child: AnimatedContainer(' },
+      { ln: 369, kind: 'ctx', text: '  duration: const Duration(milliseconds: 220),' },
+      { ln: 370, kind: 'del', text: '- onGenerateRoute: (_) => MaterialPageRoute(builder: (_) => const Splash()),' },
+      { ln: 371, kind: 'add', text: '+ key: ValueKey(\'${activeScreen.id}_$_appPreview\'),' },
+      { ln: 372, kind: 'add', text: '+ pages: [MaterialPage<void>(key: ValueKey(activeScreen.id), child: view)],' },
+      { ln: 373, kind: 'add', text: '+ onDidRemovePage: (_) {},' },
+      { ln: 374, kind: 'ctx', text: '),' },
+    ];
     return (
-      <div className="grid grid-cols-12 gap-6">
-        <div className="col-span-7 rounded-bento bg-[#0F172A] text-white p-6 font-mono text-xs space-y-2">
-          <div className="text-[#4ADE80] font-bold flex items-center gap-2">
-            <Code2 className="w-4 h-4" /> {screen.title}
+      <div className="space-y-6">
+        <div className="grid grid-cols-12 gap-6">
+          <div className="col-span-7 rounded-bento bg-[#0F172A] text-white p-6 font-mono text-xs space-y-2 border border-[#26334D]">
+            <div className="flex items-center justify-between pb-3 border-b border-[#1E293B]">
+              <div className="text-[#4ADE80] font-bold flex items-center gap-2">
+                <Code2 className="w-4 h-4" /> lib/main.dart • {screen.title}
+              </div>
+              <span className="px-2.5 py-1 rounded-full bg-[#132F25] text-[#4ADE80] text-[10px] font-bold">PR #42 • +3 / -1</span>
+            </div>
+            {codeLines.map((l) => (
+              <div
+                key={l.ln}
+                className={`flex items-center gap-3 px-3 py-1.5 rounded-lg ${
+                  l.kind === 'del'
+                    ? 'bg-[#EF4444]/20 text-[#FCA5A5]'
+                    : l.kind === 'add'
+                      ? 'bg-[#4ADE80]/20 text-[#86EFAC]'
+                      : 'text-[#CBD5E1]'
+                }`}
+              >
+                <span className="w-7 text-[#64748B] select-none">{l.ln}</span>
+                <span>{l.text}</span>
+              </div>
+            ))}
+            <div className="pt-3 border-t border-[#1E293B] flex items-center justify-between text-[11px] text-[#94A3B8]">
+              <span>flutter test: 200/200 screens passed (0 RenderFlex overflows)</span>
+              <span className="text-[#4ADE80] font-bold">✓ CI Green</span>
+            </div>
           </div>
-          <div className="p-2 rounded bg-[#EF4444]/20 text-[#FCA5A5]">- onGenerateRoute: (_) =&gt; MaterialPageRoute(...)</div>
-          <div className="p-2 rounded bg-[#4ADE80]/20 text-[#86EFAC]">+ pages: [MaterialPage(key: ValueKey(activeId))]</div>
+          <div className="col-span-5 rounded-bento bg-[#D8F8B8] dark:bg-[#132F25] p-6 text-[#14532D] dark:text-[#D8F8B8] flex flex-col justify-between space-y-4">
+            <div className="flex items-center justify-between">
+              <span className="px-3 py-1 rounded-full bg-[#0F172A] text-white text-[10px] font-bold">RUBRIC SCORE</span>
+              <span className="text-3xl font-extrabold">96 / 100</span>
+            </div>
+            <div>
+              <div className="font-bold text-lg">Live Preview • {screen.metric}</div>
+              <div className="text-xs opacity-85 mt-1">{screen.subtitle}</div>
+            </div>
+            <div className="space-y-2">
+              {[
+                { label: 'State Isolation & ValueKey', pct: '100%' },
+                { label: 'Light/Dark AppTokens Parity', pct: '98%' },
+                { label: 'Automated Widget Coverage', pct: '94%' },
+              ].map((r) => (
+                <div key={r.label} className="p-2.5 rounded-xl bg-white/70 dark:bg-[#0B1120]/50 flex items-center justify-between text-xs font-bold">
+                  <span>{r.label}</span>
+                  <span>{r.pct}</span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
-        <div className="col-span-5 rounded-bento bg-[#D8F8B8] dark:bg-[#132F25] p-7 text-[#14532D] dark:text-[#D8F8B8] flex flex-col justify-between">
-          <div className="font-bold text-lg">Live Preview • {screen.metric}</div>
-          <div className="text-xs opacity-85">{screen.subtitle}</div>
+        <div className="grid grid-cols-3 gap-5">
+          <div className="rounded-bento bg-white dark:bg-[#131C31] border border-[#E5E7EB] dark:border-[#26334D] p-5 space-y-2">
+            <div className="text-xs font-bold text-[#3B82F6]">MENTOR INLINE NOTE</div>
+            <div className="text-sm font-bold">Sarah Jenkins • Staff Engineer</div>
+            <div className="text-xs text-[#64748B]">Declarative pages eliminate route caching bugs on Flutter Web release builds.</div>
+          </div>
+          <div className="rounded-bento bg-[#DCEEFF] dark:bg-[#132542] p-5 space-y-2 text-[#1E3A8A] dark:text-[#DCEEFF]">
+            <div className="text-xs font-bold">UNIT TEST RUNNER</div>
+            <div className="text-lg font-extrabold">0.42s • 3 Suites Passed</div>
+            <div className="text-xs opacity-80">390×844 Mobile + 1440×900 Desktop</div>
+          </div>
+          <div className="rounded-bento bg-[#F9E2F4] dark:bg-[#2E1630] p-5 space-y-2 text-[#831843] dark:text-[#F9E2F4]">
+            <div className="text-xs font-bold">NEXT CHECKPOINT</div>
+            <div className="text-lg font-extrabold">Deploy to GitHub Pages</div>
+            <div className="text-xs opacity-80">Auto-Adaptive Single-URL Showcase</div>
+          </div>
         </div>
       </div>
     );
@@ -382,50 +448,84 @@ export const ScreenRenderer: React.FC<{ screen: DesktopScreenMeta }> = ({
 
   if (screen.id === 'D030' || screen.id === 'D086') {
     return (
-      <div className="rounded-bento bg-gradient-to-br from-[#D8F8B8] via-[#DCEEFF] to-[#F9E2F4] p-10 text-[#0F172A] flex items-center justify-between">
-        <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 text-xs font-extrabold">
-            <Award className="w-4 h-4 text-[#3B82F6]" /> VERIFIED GRADUATION CERTIFICATE
+      <div className="space-y-6">
+        <div className="rounded-bento bg-gradient-to-br from-[#D8F8B8] via-[#DCEEFF] to-[#F9E2F4] p-10 text-[#0F172A] flex items-center justify-between">
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-2 text-xs font-extrabold">
+              <Award className="w-4 h-4 text-[#3B82F6]" /> VERIFIED GRADUATION CERTIFICATE • EP-US-2026-042
+            </div>
+            <div className="text-3xl font-extrabold">{COHORT_USER.name}</div>
+            <div className="text-sm font-semibold">{screen.subtitle} • {COHORT_USER.city}</div>
           </div>
-          <div className="text-3xl font-extrabold">{COHORT_USER.name}</div>
-          <div className="text-sm font-semibold">{screen.subtitle}</div>
+          <QrCode className="w-24 h-24" />
         </div>
-        <QrCode className="w-24 h-24" />
+        <div className="grid grid-cols-3 gap-5">
+          {[
+            { label: 'Flutter 3.x Architecture', score: '98%', bg: 'bg-white dark:bg-[#131C31]' },
+            { label: 'React 18 & Tailwind UI', score: '96%', bg: 'bg-white dark:bg-[#131C31]' },
+            { label: 'Figma Variables & Tokens', score: '100%', bg: 'bg-white dark:bg-[#131C31]' },
+          ].map((s) => (
+            <div key={s.label} className={`rounded-bento ${s.bg} border border-[#E5E7EB] dark:border-[#26334D] p-6`}>
+              <div className="text-xs text-[#64748B] font-bold">VERIFIED SKILL</div>
+              <div className="text-lg font-bold mt-1">{s.label}</div>
+              <div className="text-2xl font-extrabold text-[#3B82F6] mt-2">{s.score}</div>
+            </div>
+          ))}
+        </div>
       </div>
     );
   }
 
   return (
-    <div className="grid grid-cols-12 gap-6">
-      <div className="col-span-8 rounded-bento bg-white dark:bg-[#131C31] border border-[#E5E7EB] dark:border-[#26334D] p-7 space-y-5">
-        <div className="flex items-center justify-between">
-          <div>
-            <span className="px-3 py-1 rounded-full bg-[#D8F8B8] text-[#14532D] text-xs font-bold">{screen.category}</span>
-            <h2 className="text-xl font-bold mt-2">{screen.title}</h2>
-          </div>
-          <div className="text-2xl font-extrabold text-[#3B82F6]">{screen.metric}</div>
-        </div>
-        <div className="grid grid-cols-2 gap-4">
-          {MENTORS.map((m) => (
-            <div key={m.id} className="p-4 rounded-2xl bg-[#F5F6F8] dark:bg-[#1E293B] flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-[#3B82F6] text-white flex items-center justify-center font-bold text-xs">{m.initials}</div>
-              <div className="min-w-0">
-                <div className="font-bold text-sm truncate">{m.name}</div>
-                <div className="text-xs text-[#64748B] truncate">{m.company} • ${m.rate}/hr</div>
-              </div>
+    <div className="space-y-6">
+      <div className="grid grid-cols-12 gap-6">
+        <div className="col-span-8 rounded-bento bg-white dark:bg-[#131C31] border border-[#E5E7EB] dark:border-[#26334D] p-7 space-y-5">
+          <div className="flex items-center justify-between">
+            <div>
+              <span className="px-3 py-1 rounded-full bg-[#D8F8B8] text-[#14532D] text-xs font-bold">{screen.category}</span>
+              <h2 className="text-xl font-bold mt-2">{screen.title}</h2>
             </div>
-          ))}
+            <div className="text-2xl font-extrabold text-[#3B82F6]">{screen.metric}</div>
+          </div>
+          <div className="grid grid-cols-2 gap-4">
+            {MENTORS.map((m) => (
+              <div key={m.id} className="p-4 rounded-2xl bg-[#F5F6F8] dark:bg-[#1E293B] flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-[#3B82F6] text-white flex items-center justify-center font-bold text-xs">{m.initials}</div>
+                <div className="min-w-0">
+                  <div className="font-bold text-sm truncate">{m.name}</div>
+                  <div className="text-xs text-[#64748B] truncate">{m.company} • ${m.rate}/hr</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="col-span-4 rounded-bento bg-[#DCEEFF] dark:bg-[#132542] p-7 flex flex-col justify-between space-y-5">
+          <div>
+            <div className="text-xs font-bold uppercase text-[#1E3A8A] dark:text-[#DCEEFF]">Interactive Goal Slider</div>
+            <div className="text-3xl font-extrabold mt-2">{goalHours} hrs/wk</div>
+            <input type="range" min={6} max={35} value={goalHours} onChange={(e) => setGoalHours(Number(e.target.value))} className="w-full mt-4" />
+          </div>
+          <button className="inline-flex items-center justify-center gap-2 w-full py-3 rounded-full bg-[#0F172A] text-white dark:bg-[#F8FAFC] dark:text-[#0B1120] text-xs font-bold">
+            <Play className="w-3.5 h-3.5" /> {screen.cta}
+          </button>
         </div>
       </div>
-      <div className="col-span-4 rounded-bento bg-[#DCEEFF] dark:bg-[#132542] p-7 flex flex-col justify-between space-y-5">
-        <div>
-          <div className="text-xs font-bold uppercase text-[#1E3A8A] dark:text-[#DCEEFF]">Interactive Goal Slider</div>
-          <div className="text-3xl font-extrabold mt-2">{goalHours} hrs/wk</div>
-          <input type="range" min={6} max={35} value={goalHours} onChange={(e) => setGoalHours(Number(e.target.value))} className="w-full mt-4" />
-        </div>
-        <button className="inline-flex items-center justify-center gap-2 w-full py-3 rounded-full bg-[#0F172A] text-white dark:bg-[#F8FAFC] dark:text-[#0B1120] text-xs font-bold">
-          <Play className="w-3.5 h-3.5" /> {screen.cta}
-        </button>
+
+      <div className="grid grid-cols-3 gap-5">
+        {ACTIVE_LESSONS.map((l) => (
+          <div key={l.id} className="rounded-bento bg-white dark:bg-[#131C31] border border-[#E5E7EB] dark:border-[#26334D] p-5 space-y-3">
+            <div className="flex items-center justify-between">
+              <div className="font-bold text-sm">{l.title}</div>
+              <span className="text-xs font-bold text-[#3B82F6]">{l.left}</span>
+            </div>
+            <div className="flex gap-1.5">
+              {Array.from({ length: l.total }).map((_, idx) => (
+                <div key={idx} className="h-2.5 flex-1 rounded-full" style={{ backgroundColor: idx < l.filled ? l.color : '#E5E7EB' }} />
+              ))}
+            </div>
+            <div className="text-xs text-[#64748B]">Lead Mentor: {l.mentor} • PST Cohort</div>
+          </div>
+        ))}
       </div>
     </div>
   );
